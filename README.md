@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Prakash Neupane</h1>
-<h3 align="center"> cybersecurity enthusiast</h3>
+<h3 align="center"> cybersecurity enthusiast and side by side learning software engineering</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=prakashsoc-spec&color=blue" alt="profile views" />
