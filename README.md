@@ -8,20 +8,18 @@
 ---
 
 ## 🙋 About Me
-- 🔭 I'm currently working on **[project]**
-- 🌱 I'm currently learning **[technology]**
-- 🤝 I'm looking to collaborate on **[topic]**
-- 💬 Ask me about **[skills/topics]**
-- 📍 Based in **[city, country]**
-- ⚡ Fun fact: **[something about you]**
+- 🔭 I'm currently working on my cybersecurity journey.
+- 🌱 I'm currently learning Networking and linux.
+- 📍 Based in Pokhara,Nepal
+- ⚡ Fun fact: I like to learn new tools and surfing in cyber world.
 
 ---
 
 ## 🛠️ Tech Stack
-**Languages:** [e.g. Python, JavaScript]
-**Frameworks/Libraries:** [e.g. React, Django]
-**Tools:** [e.g. Git, Docker, VS Code]
-**Databases:** [e.g. MySQL, MongoDB]
+Languages: HTML, CSS, JavaScript
+Frameworks/Libraries: React
+Tools: Git , Vscode, Docker, postman
+Databases: Mongodb, Mysql
 
 ---
 
