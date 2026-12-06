@@ -1,3 +1,10 @@
+<h1 align="center">Hi 👋, I'm Prakash Neupane</h1>
+<h3 align="center"> cybersecurity enthusiast</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prakashsoc-spec&color=blue" alt="profile views" />
+</p>
+
 # 💫 About Me:
 🔭 I'm currently working on my cybersecurity journey.<br>🌱 I'm currently learning Networking and linux.<br>📍 Based in Pokhara,Nepal<br>⚡ Fun fact: I like to learn new tools and surfing in cyber world.
 
